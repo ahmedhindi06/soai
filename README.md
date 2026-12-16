@@ -37,7 +37,7 @@ Open `script.js` and edit the `people` object. Each person has:
 - `image`
 - `summary` / `summaryAr`
 
-First click expands the profile summary. A second click on the card opens LinkedIn in a new tab. The LinkedIn link itself opens immediately.
+Each person card is a single-click link. Clicking anywhere on the card opens that person’s LinkedIn profile in a new tab. Profile photos are loaded from local `assets/` files when supplied; LinkedIn does not provide a reliable public image URL for static GitHub Pages sites.
 
 ## Add sponsors
 In `script.js`, find `const sponsors = []` and add entries like:
@@ -58,11 +58,11 @@ You can add new tiers by editing the `tiers` array inside `renderSponsors()`.
 
 ## Activate email forms
 Forms use FormSubmit AJAX:
-`https://formsubmit.co/ajax/ahmadh@scs.org.sy`
+`https://formsubmit.co/ajax/soai@scs.org.sy`
 
 1. Publish the site.
 2. Submit a test message using the website.
-3. FormSubmit will send an activation email to `ahmadh@scs.org.sy` the first time.
+3. FormSubmit will send an activation email to `soai@scs.org.sy` the first time.
 4. Open that email and confirm activation.
 5. Submit another test message to verify delivery.
 

@@ -5,12 +5,12 @@
    LinkedIn profile images cannot be fetched automatically.
    ========================================================= */
 
-const CONTACT_EMAIL = "ahmadh@scs.org.sy";
+const CONTACT_EMAIL = "soai@scs.org.sy";
 const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
 
 const translations = {
   en: {
-    navAbout:"About", navIOAI:"International Path", navTeam:"Our Team", navScientific:"Scientific Committee", navCoaches:"Coaches", navSponsors:"Sponsors", navContact:"Contact", navJoin:"Get involved",
+    recognitionKicker:"INTERNATIONAL ACHIEVEMENTS", recognitionTitle:'Recognized on <em>international stages.</em>', recognitionText:"Five international medals and accreditation by international olympiad organizations.", accreditedBy:"ACCREDITED BY", navAbout:"About", navIOAI:"International Path", navTeam:"Our Team", navScientific:"Scientific Committee", navCoaches:"Coaches", navSponsors:"Sponsors", navContact:"Contact", navJoin:"Get involved",
     heroEyebrow:"SYRIA'S NATIONAL AI COMPETITION", heroTitle:'Building Syria\'s <em>AI future.</em>', heroDescription:"A national platform that discovers, develops, and connects exceptional young talent in artificial intelligence — preparing a new generation to shape the future.", heroLearn:"Explore the Olympiad", heroTeam:"Meet our team", heroNote:"Knowledge. Opportunity. Impact.", heroArtCaption:"Talent meets possibility", heroScroll:"SCROLL TO DISCOVER",
     aboutKicker:"01 / THE OLYMPIAD", aboutTitle:'A platform for <em>future builders.</em>', aboutIntro:"The Syrian AI Olympiad is a national initiative designed to make artificial intelligence education accessible, identify promising students, and create meaningful pathways into the global AI community.", visionTitle:"Our vision", visionText:"To nurture a generation of Syrian innovators equipped with the knowledge, skills, and confidence to contribute to the development of artificial intelligence locally and globally.", visionLabel:"LEARN · BUILD · REPRESENT", objectivesTitle:"Key objectives", objective1:"Discover and support talented school students with an interest in AI.", objective2:"Provide structured learning in mathematics, programming, and machine learning.", objective3:"Build a fair, transparent, and merit-based national selection pathway.", objective4:"Connect Syrian talent with international opportunities and communities.", focusKicker:"WHAT WE EXPLORE", focusTitle:"Core areas of focus", focusML:"Learning from data, discovering patterns, and building predictive systems.", focusNN:"Understanding the models behind modern intelligent systems.", focusNLP:"Enabling machines to process, understand, and generate language.", focusCV:"Teaching machines to interpret and reason about visual information.",
     ioaiCaption:"A global community of young AI talent", ioaiKicker:"02 / THE INTERNATIONAL PATH", ioaiTitle:'From national talent<br>to <em>global stages.</em>', ioaiText:"The International Olympiad in Artificial Intelligence (IOAI) brings together talented students from around the world. Through the Syrian AI Olympiad, students can pursue a structured path toward representing Syria in international AI competitions.", ioaiLink:"Discover IOAI",
@@ -20,7 +20,7 @@ const translations = {
     cardTap:"Open LinkedIn profile", cardOpen:"Open LinkedIn profile", linkedin:"View LinkedIn profile", formSuccess:"Thank you! Your message has been sent.", formError:"We couldn't submit the form automatically. You can send it using your email app.", formFallback:"Open email", formSending:"Sending…", formTierNational:"National", formTierPlatinum:"Platinum", formTierGold:"Gold", formTierSilver:"Silver", noSponsors:"Sponsor information will be announced soon."
   },
   ar: {
-    navAbout:"عن الأولمبياد", navIOAI:"المسار الدولي", navTeam:"فريقنا", navScientific:"اللجنة العلمية", navCoaches:"المدربون", navSponsors:"الرعاة", navContact:"تواصل معنا", navJoin:"ساهم معنا",
+    recognitionKicker:"إنجازات دولية", recognitionTitle:'إنجازاتنا على <em>المنصات الدولية.</em>', recognitionText:"خمس ميداليات دولية واعتمادات من منظمات أولمبياد دولية.", accreditedBy:"الاعتمادات الدولية", navAbout:"عن الأولمبياد", navIOAI:"المسار الدولي", navTeam:"فريقنا", navScientific:"اللجنة العلمية", navCoaches:"المدربون", navSponsors:"الرعاة", navContact:"تواصل معنا", navJoin:"ساهم معنا",
     heroEyebrow:"الأولمبياد الوطني السوري للذكاء الاصطناعي", heroTitle:'نبني مستقبل <em>الذكاء الاصطناعي في سوريا.</em>', heroDescription:"منصة وطنية لاكتشاف المواهب الشابة في الذكاء الاصطناعي وتطويرها وربطها بالفرص، لإعداد جيل جديد قادر على صناعة المستقبل.", heroLearn:"اكتشف الأولمبياد", heroTeam:"تعرّف على فريقنا", heroNote:"المعرفة. الفرص. الأثر.", heroArtCaption:"حيث تلتقي الموهبة بالفرصة", heroScroll:"تابع لاكتشاف المزيد",
     aboutKicker:"01 / عن الأولمبياد", aboutTitle:'منصة لصنّاع <em>المستقبل.</em>', aboutIntro:"الأولمبياد السوري للذكاء الاصطناعي مبادرة وطنية تهدف إلى إتاحة تعليم الذكاء الاصطناعي، واكتشاف الطلاب الواعدين، وفتح مسارات حقيقية أمامهم للوصول إلى مجتمع الذكاء الاصطناعي العالمي.", visionTitle:"رؤيتنا", visionText:"نسعى إلى تنشئة جيل من المبتكرين السوريين يمتلك المعرفة والمهارات والثقة للمساهمة في تطوير الذكاء الاصطناعي محلياً وعالمياً.", visionLabel:"نتعلّم · نبني · نمثّل", objectivesTitle:"أهدافنا الأساسية", objective1:"اكتشاف الطلاب الموهوبين المهتمين بمجال الذكاء الاصطناعي ودعمهم.", objective2:"توفير مسار تعليمي منظم في الرياضيات والبرمجة وتعلّم الآلة.", objective3:"بناء مسار وطني للاختيار قائم على النزاهة والشفافية والاستحقاق.", objective4:"ربط المواهب السورية بالفرص والمجتمعات الدولية.", focusKicker:"مجالات التركيز", focusTitle:"المجالات العلمية الأساسية", focusML:"التعلّم من البيانات واكتشاف الأنماط وبناء الأنظمة التنبؤية.", focusNN:"فهم النماذج التي تقوم عليها الأنظمة الذكية الحديثة.", focusNLP:"تمكين الحواسيب من معالجة اللغة وفهمها وتوليدها.", focusCV:"تعليم الحواسيب تفسير المعلومات المرئية والاستدلال منها.",
     ioaiCaption:"مجتمع عالمي للمواهب الشابة في الذكاء الاصطناعي", ioaiKicker:"02 / المسار الدولي", ioaiTitle:'من المواهب الوطنية<br>إلى <em>المنصات العالمية.</em>', ioaiText:"يجمع الأولمبياد الدولي للذكاء الاصطناعي (IOAI) الطلاب المتميزين من مختلف أنحاء العالم. ومن خلال الأولمبياد السوري للذكاء الاصطناعي، يمكن للطلاب خوض مسار منظم نحو تمثيل سوريا في المنافسات الدولية.", ioaiLink:"تعرّف على IOAI",
@@ -33,7 +33,7 @@ const translations = {
 
 const people = {
   organizers: [
-    { name:"Ahmed Hindi", nameAr:"أحمد حندي", role:"Founder & Director", roleAr:"مؤسس ومدير الأولمبياد", linkedin:"https://www.linkedin.com/in/ahmed-hindi1", image:"assets/ahmed-hindi.jpg", summary:"Founder and Director of the Syrian AI Olympiad, leading its national development, strategic direction, and overall organization.", summaryAr:"مؤسس ومدير الأولمبياد السوري للذكاء الاصطناعي، يقود تطويره الوطني وتوجهه الاستراتيجي وعملياته التنظيمية." },
+    { name:"Ahmed Hindi", nameAr:"أحمد حندي", role:"Founder & Director", roleAr:"مؤسس ومدير الأولمبياد", linkedin:"https://www.linkedin.com/in/ahmed-hindi1", image:"assets/ahmed-hindi.jpg", headline:"", headlineAr:"", summary:"Founder and Director of the Syrian AI Olympiad, leading its national development, strategic direction, and overall organization.", summaryAr:"مؤسس ومدير الأولمبياد السوري للذكاء الاصطناعي، يقود تطويره الوطني وتوجهه الاستراتيجي وعملياته التنظيمية." },
     { name:"Dr. Sinan Hatahet", nameAr:"د. سنان حتاحت", role:"President of the Syrian Computer Society", roleAr:"رئيس الجمعية العلمية السورية للمعلوماتية", linkedin:"https://www.linkedin.com/in/shatahet/", image:"assets/sinan-hatahet.jpg", summary:"President of the Syrian Computer Society, supporting the institutional leadership and development of the Olympiad.", summaryAr:"رئيس الجمعية العلمية السورية للمعلوماتية، ويسهم في دعم القيادة المؤسسية وتطوير الأولمبياد." },
     { name:"Wassim Massad", nameAr:"وسيم مسعد", role:"Public Relations Manager", roleAr:"مدير العلاقات العامة", linkedin:"https://www.linkedin.com/in/wassim-massad-8b2223204", image:"assets/wassim-massad.jpg", summary:"Leads public relations coordination and communications supporting the Olympiad.", summaryAr:"يتولى تنسيق العلاقات العامة والتواصل بما يدعم حضور الأولمبياد وأنشطته." }
   ],
@@ -61,6 +61,14 @@ const people = {
   ]
 };
 
+/* Verified achievements supplied by the SOAI team. */
+const achievements = [
+  { medal:"Silver", event:"IOAI", count:1, medalAr:"فضية", eventAr:"IOAI" },
+  { medal:"Bronze", event:"IOAI", count:1, medalAr:"برونزية", eventAr:"IOAI" },
+  { medal:"Bronze", event:"APOAI", count:3, medalAr:"برونزيات", eventAr:"APOAI" }
+];
+const accreditations = ["IOAI", "IAIO", "APOAI", "ICO", "ICOA"];
+
 /* Add sponsors here. Each sponsor needs a tier, name, and optional local logo path. */
 const sponsors = [
   // Example: { tier: "National", name: "Sponsor Name", logo: "assets/sponsors/sponsor-name.png", website: "https://example.com" }
@@ -84,6 +92,7 @@ function applyTranslations() {
   toggle.textContent = currentLanguage === "en" ? "AR" : "EN";
   toggle.setAttribute("aria-label", currentLanguage === "en" ? "التبديل إلى العربية" : "Switch to English");
   renderPeople();
+  renderAchievements();
   renderSponsors();
   renderSectionContactBars();
 }
@@ -131,6 +140,20 @@ function renderPeople() {
     target.innerHTML = "";
     people[group].forEach((person, index) => target.appendChild(createPersonCard(person, group, index)));
   });
+}
+
+function renderAchievements() {
+  const target = document.getElementById("achievementGrid");
+  if (!target) return;
+  target.innerHTML = achievements.map(item => `
+    <article class="achievement-card">
+      <span class="achievement-count">${item.count}</span>
+      <span class="achievement-medal">${currentLanguage === "ar" ? item.medalAr : item.medal}</span>
+      <strong>${item.event}</strong>
+      <small>${currentLanguage === "ar" ? "ميدالية دولية" : "International medal"}</small>
+    </article>`).join("");
+  const acc = document.getElementById("accreditationList");
+  if (acc) acc.innerHTML = accreditations.map(name => `<span class="accreditation-pill">${name}</span>`).join("");
 }
 
 function renderSponsors() {
@@ -277,6 +300,7 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("currentYear").textContent = new Date().getFullYear();
   setupNavigation();
   renderPeople();
+  renderAchievements();
   renderSponsors();
   renderSectionContactBars();
   attachFormHandlers();
