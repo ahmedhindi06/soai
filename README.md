@@ -87,3 +87,14 @@ The expert roles for Mark Jabbour, Majd Al-Kawaas, and Sarah Albarri are intenti
 
 ### Person cards
 Every person card is a single-click link. Clicking anywhere on a card opens that person’s LinkedIn profile in a new tab. Profile photos are loaded from local `assets/` files when supplied; LinkedIn does not provide a reliable public image URL for static GitHub Pages sites.
+
+## Website pages
+
+The site is split into dedicated pages:
+- `index.html` — homepage and Olympiad information
+- `organizers.html` — organizing team
+- `scientific.html` — scientific committee
+- `coaches.html` — coaches
+- `experts.html` — past collaborating experts
+
+Keep all HTML files, `styles.css`, `script.js`, and the `assets` folder in the same repository root so navigation and profile images work correctly.
